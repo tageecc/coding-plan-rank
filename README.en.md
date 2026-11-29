@@ -1,4 +1,4 @@
-<a id="plans"></a>Updated: 2026-11-28 16:58 (UTC+8)
+<a id="plans"></a>Updated: 2026-11-29 16:53 (UTC+8)
 
 <table width="100%">
 <thead><tr><th width="1000" nowrap>Tool</th><th width="1000" nowrap>Plan</th><th width="1000" nowrap align="right">CNY/mo</th><th width="1000" nowrap>Reset</th><th width="1000" nowrap align="right">Usage</th></tr></thead>

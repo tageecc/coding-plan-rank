@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-05T09:16:27.192Z",
+  "attemptedAt": "2026-12-06T08:59:06.107Z",
   "providers": [
     {
       "id": "aliyun-cn",
@@ -12,13 +12,13 @@
       "id": "antigravity",
       "status": "needs-review",
       "checkedAt": "2026-11-23T09:34:49.346Z",
-      "error": "ReviewError: Google AI Pro regular monthly price: missing or ambiguous official evidence",
+      "error": "ReviewError: Google: free individual price changed",
       "changed": false
     },
     {
       "id": "claude",
       "status": "ok",
-      "checkedAt": "2026-12-05T09:16:27.192Z",
+      "checkedAt": "2026-12-06T08:59:06.107Z",
       "changed": false
     },
     {
@@ -31,7 +31,7 @@
     {
       "id": "copilot",
       "status": "ok",
-      "checkedAt": "2026-12-05T09:16:27.192Z",
+      "checkedAt": "2026-12-06T08:59:06.107Z",
       "changed": false
     },
     {
@@ -44,43 +44,43 @@
     {
       "id": "devin",
       "status": "ok",
-      "checkedAt": "2026-12-05T09:16:27.192Z",
+      "checkedAt": "2026-12-06T08:59:06.107Z",
       "changed": false
     },
     {
       "id": "glm",
       "status": "ok",
-      "checkedAt": "2026-12-05T09:16:27.192Z",
+      "checkedAt": "2026-12-06T08:59:06.107Z",
       "changed": false
     },
     {
       "id": "glm-cn",
       "status": "ok",
-      "checkedAt": "2026-12-05T09:16:27.192Z",
+      "checkedAt": "2026-12-06T08:59:06.107Z",
       "changed": false
     },
     {
       "id": "kimi",
       "status": "ok",
-      "checkedAt": "2026-12-05T09:16:27.192Z",
+      "checkedAt": "2026-12-06T08:59:06.107Z",
       "changed": false
     },
     {
       "id": "kimi-cn",
       "status": "ok",
-      "checkedAt": "2026-12-05T09:16:27.192Z",
+      "checkedAt": "2026-12-06T08:59:06.107Z",
       "changed": false
     },
     {
       "id": "kiro",
       "status": "ok",
-      "checkedAt": "2026-12-05T09:16:27.192Z",
+      "checkedAt": "2026-12-06T08:59:06.107Z",
       "changed": false
     },
     {
       "id": "mimo-cn",
       "status": "ok",
-      "checkedAt": "2026-12-05T09:16:27.192Z",
+      "checkedAt": "2026-12-06T08:59:06.107Z",
       "changed": false
     },
     {
@@ -100,19 +100,19 @@
     {
       "id": "tencent-cn",
       "status": "ok",
-      "checkedAt": "2026-12-05T09:16:27.192Z",
+      "checkedAt": "2026-12-06T08:59:06.107Z",
       "changed": false
     },
     {
       "id": "tencent-hy",
       "status": "ok",
-      "checkedAt": "2026-12-05T09:16:27.192Z",
+      "checkedAt": "2026-12-06T08:59:06.107Z",
       "changed": false
     },
     {
       "id": "volc-cn",
       "status": "ok",
-      "checkedAt": "2026-12-05T09:16:27.192Z",
+      "checkedAt": "2026-12-06T08:59:06.107Z",
       "changed": false
     }
   ],
@@ -121,7 +121,7 @@
     "quote": "CNY",
     "rate": 6.670586,
     "rateDate": "2026-12-04",
-    "checkedAt": "2026-12-05T09:16:27.192Z",
+    "checkedAt": "2026-12-06T08:59:06.107Z",
     "referenceRates": {
       "USD": 1.0801,
       "CNY": 7.2049

@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-08T11:56:22.716Z",
+  "attemptedAt": "2026-12-09T12:59:03.329Z",
   "providers": [
     {
       "id": "aliyun-cn",
@@ -18,7 +18,7 @@
     {
       "id": "claude",
       "status": "ok",
-      "checkedAt": "2026-12-08T11:56:22.716Z",
+      "checkedAt": "2026-12-09T12:59:03.329Z",
       "changed": false
     },
     {
@@ -31,56 +31,56 @@
     {
       "id": "copilot",
       "status": "ok",
-      "checkedAt": "2026-12-08T11:56:22.716Z",
+      "checkedAt": "2026-12-09T12:59:03.329Z",
       "changed": false
     },
     {
       "id": "cursor",
       "status": "needs-review",
       "checkedAt": "2026-11-30T09:59:49.779Z",
-      "error": "ReviewError: URL outside official HTTPS allowlist: grok.com",
+      "error": "ReviewError: URL outside official HTTPS allowlist: docs.grok.com",
       "changed": false
     },
     {
       "id": "devin",
       "status": "ok",
-      "checkedAt": "2026-12-08T11:56:22.716Z",
+      "checkedAt": "2026-12-09T12:59:03.329Z",
       "changed": false
     },
     {
       "id": "glm",
       "status": "ok",
-      "checkedAt": "2026-12-08T11:56:22.716Z",
+      "checkedAt": "2026-12-09T12:59:03.329Z",
       "changed": false
     },
     {
       "id": "glm-cn",
       "status": "ok",
-      "checkedAt": "2026-12-08T11:56:22.716Z",
+      "checkedAt": "2026-12-09T12:59:03.329Z",
       "changed": false
     },
     {
       "id": "kimi",
       "status": "ok",
-      "checkedAt": "2026-12-08T11:56:22.716Z",
+      "checkedAt": "2026-12-09T12:59:03.329Z",
       "changed": false
     },
     {
       "id": "kimi-cn",
       "status": "ok",
-      "checkedAt": "2026-12-08T11:56:22.716Z",
+      "checkedAt": "2026-12-09T12:59:03.329Z",
       "changed": false
     },
     {
       "id": "kiro",
       "status": "ok",
-      "checkedAt": "2026-12-08T11:56:22.716Z",
+      "checkedAt": "2026-12-09T12:59:03.329Z",
       "changed": false
     },
     {
       "id": "mimo-cn",
       "status": "ok",
-      "checkedAt": "2026-12-08T11:56:22.716Z",
+      "checkedAt": "2026-12-09T12:59:03.329Z",
       "changed": false
     },
     {
@@ -100,31 +100,32 @@
     {
       "id": "tencent-cn",
       "status": "ok",
-      "checkedAt": "2026-12-08T11:56:22.716Z",
+      "checkedAt": "2026-12-09T12:59:03.329Z",
       "changed": false
     },
     {
       "id": "tencent-hy",
       "status": "ok",
-      "checkedAt": "2026-12-08T11:56:22.716Z",
+      "checkedAt": "2026-12-09T12:59:03.329Z",
       "changed": false
     },
     {
       "id": "volc-cn",
-      "status": "ok",
+      "status": "needs-review",
       "checkedAt": "2026-12-08T11:56:22.716Z",
+      "error": "ReviewError: Official section changed: 用量说明",
       "changed": false
     }
   ],
   "exchangeRate": {
     "base": "USD",
     "quote": "CNY",
-    "rate": 6.665716,
-    "rateDate": "2026-12-07",
-    "checkedAt": "2026-12-08T11:56:22.716Z",
+    "rate": 6.67352,
+    "rateDate": "2026-12-08",
+    "checkedAt": "2026-12-09T12:59:03.329Z",
     "referenceRates": {
-      "USD": 1.0865,
-      "CNY": 7.2423
+      "USD": 1.0846,
+      "CNY": 7.2381
     },
     "status": "ok",
     "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"

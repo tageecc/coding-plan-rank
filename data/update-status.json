@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-14T15:53:11.593Z",
+  "attemptedAt": "2026-12-15T20:27:25.276Z",
   "providers": [
     {
       "id": "aliyun-cn",
@@ -32,7 +32,7 @@
     {
       "id": "copilot",
       "status": "ok",
-      "checkedAt": "2026-12-14T15:53:11.593Z",
+      "checkedAt": "2026-12-15T20:27:25.276Z",
       "changed": false
     },
     {
@@ -45,43 +45,43 @@
     {
       "id": "devin",
       "status": "ok",
-      "checkedAt": "2026-12-14T15:53:11.593Z",
+      "checkedAt": "2026-12-15T20:27:25.276Z",
       "changed": false
     },
     {
       "id": "glm",
       "status": "ok",
-      "checkedAt": "2026-12-14T15:53:11.593Z",
+      "checkedAt": "2026-12-15T20:27:25.276Z",
       "changed": false
     },
     {
       "id": "glm-cn",
       "status": "ok",
-      "checkedAt": "2026-12-14T15:53:11.593Z",
+      "checkedAt": "2026-12-15T20:27:25.276Z",
       "changed": false
     },
     {
       "id": "kimi",
       "status": "ok",
-      "checkedAt": "2026-12-14T15:53:11.593Z",
+      "checkedAt": "2026-12-15T20:27:25.276Z",
       "changed": false
     },
     {
       "id": "kimi-cn",
       "status": "ok",
-      "checkedAt": "2026-12-14T15:53:11.593Z",
+      "checkedAt": "2026-12-15T20:27:25.276Z",
       "changed": false
     },
     {
       "id": "kiro",
       "status": "ok",
-      "checkedAt": "2026-12-14T15:53:11.593Z",
+      "checkedAt": "2026-12-15T20:27:25.276Z",
       "changed": false
     },
     {
       "id": "mimo-cn",
       "status": "ok",
-      "checkedAt": "2026-12-14T15:53:11.593Z",
+      "checkedAt": "2026-12-15T20:27:25.276Z",
       "changed": false
     },
     {
@@ -101,31 +101,31 @@
     {
       "id": "tencent-cn",
       "status": "ok",
-      "checkedAt": "2026-12-14T15:53:11.593Z",
+      "checkedAt": "2026-12-15T20:27:25.276Z",
       "changed": false
     },
     {
       "id": "tencent-hy",
       "status": "ok",
-      "checkedAt": "2026-12-14T15:53:11.593Z",
+      "checkedAt": "2026-12-15T20:27:25.276Z",
       "changed": false
     },
     {
       "id": "volc-cn",
       "status": "ok",
-      "checkedAt": "2026-12-14T15:53:11.593Z",
+      "checkedAt": "2026-12-15T20:27:25.276Z",
       "changed": false
     }
   ],
   "exchangeRate": {
     "base": "USD",
     "quote": "CNY",
-    "rate": 6.692022,
-    "rateDate": "2026-12-14",
-    "checkedAt": "2026-12-14T15:53:11.593Z",
+    "rate": 6.698593,
+    "rateDate": "2026-12-15",
+    "checkedAt": "2026-12-15T20:27:25.276Z",
     "referenceRates": {
-      "USD": 1.0754,
-      "CNY": 7.1966
+      "USD": 1.0733,
+      "CNY": 7.1896
     },
     "status": "ok",
     "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"

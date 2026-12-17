@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-16T12:34:32.802Z",
+  "attemptedAt": "2026-12-17T07:25:28.580Z",
   "providers": [
     {
       "id": "aliyun-cn",
@@ -26,62 +26,62 @@
       "id": "codex",
       "status": "needs-review",
       "checkedAt": "2026-11-23T09:34:49.346Z",
-      "error": "ReviewError: Missing section: \nPro plans\n",
+      "error": "ReviewError: Codex plan reset windows changed",
       "changed": false
     },
     {
       "id": "copilot",
       "status": "ok",
-      "checkedAt": "2026-12-16T12:34:32.802Z",
+      "checkedAt": "2026-12-17T07:25:28.580Z",
       "changed": false
     },
     {
       "id": "cursor",
       "status": "needs-review",
       "checkedAt": "2026-11-30T09:59:49.779Z",
-      "error": "ReviewError: URL outside official HTTPS allowlist: docs.grok.com",
+      "error": "ReviewError: URL outside official HTTPS allowlist: grok.com",
       "changed": false
     },
     {
       "id": "devin",
       "status": "ok",
-      "checkedAt": "2026-12-16T12:34:32.802Z",
+      "checkedAt": "2026-12-17T07:25:28.580Z",
       "changed": false
     },
     {
       "id": "glm",
       "status": "ok",
-      "checkedAt": "2026-12-16T12:34:32.802Z",
+      "checkedAt": "2026-12-17T07:25:28.580Z",
       "changed": false
     },
     {
       "id": "glm-cn",
       "status": "ok",
-      "checkedAt": "2026-12-16T12:34:32.802Z",
+      "checkedAt": "2026-12-17T07:25:28.580Z",
       "changed": false
     },
     {
       "id": "kimi",
       "status": "ok",
-      "checkedAt": "2026-12-16T12:34:32.802Z",
+      "checkedAt": "2026-12-17T07:25:28.580Z",
       "changed": false
     },
     {
       "id": "kimi-cn",
       "status": "ok",
-      "checkedAt": "2026-12-16T12:34:32.802Z",
+      "checkedAt": "2026-12-17T07:25:28.580Z",
       "changed": false
     },
     {
       "id": "kiro",
       "status": "ok",
-      "checkedAt": "2026-12-16T12:34:32.802Z",
+      "checkedAt": "2026-12-17T07:25:28.580Z",
       "changed": false
     },
     {
       "id": "mimo-cn",
       "status": "ok",
-      "checkedAt": "2026-12-16T12:34:32.802Z",
+      "checkedAt": "2026-12-17T07:25:28.580Z",
       "changed": false
     },
     {
@@ -101,31 +101,31 @@
     {
       "id": "tencent-cn",
       "status": "ok",
-      "checkedAt": "2026-12-16T12:34:32.802Z",
+      "checkedAt": "2026-12-17T07:25:28.580Z",
       "changed": false
     },
     {
       "id": "tencent-hy",
       "status": "ok",
-      "checkedAt": "2026-12-16T12:34:32.802Z",
+      "checkedAt": "2026-12-17T07:25:28.580Z",
       "changed": false
     },
     {
       "id": "volc-cn",
       "status": "ok",
-      "checkedAt": "2026-12-16T12:34:32.802Z",
+      "checkedAt": "2026-12-17T07:25:28.580Z",
       "changed": false
     }
   ],
   "exchangeRate": {
     "base": "USD",
     "quote": "CNY",
-    "rate": 6.698593,
-    "rateDate": "2026-12-15",
-    "checkedAt": "2026-12-16T12:34:32.802Z",
+    "rate": 6.71179,
+    "rateDate": "2026-12-16",
+    "checkedAt": "2026-12-17T07:25:28.580Z",
     "referenceRates": {
-      "USD": 1.0733,
-      "CNY": 7.1896
+      "USD": 1.0704,
+      "CNY": 7.1843
     },
     "status": "ok",
     "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"

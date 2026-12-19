@@ -20,9 +20,9 @@ Kimi Code 使用门槛 Andante 及以上 Plus 及以上
 5 小时频率窗口 有 有
 周频率窗口 有 无
 月总额度 有 有
-K3 调用门槛 Moderato 及以上 Plus 及以上
-K3 1M 上下文门槛 Allegretto 及以上 Pro 及以上
-高速版门槛 Allegretto 及以上 Pro 及以上
+K3.1 Pro 与 K3 调用门槛 Moderato 及以上 Plus 及以上
+K3.1 Pro 与 K3 1M 上下文门槛 Allegretto 及以上 Pro 及以上
+高速版门槛（含 K3.1 Pro Highspeed、K2.7 Code HighSpeed） Allegretto 及以上 Pro 及以上
 常见问题
 老套餐还能继续使用吗？
 可以。在新版套餐上线前购买的旧版套餐仍可继续使用，到期后可选择续订或升级到新版套餐。

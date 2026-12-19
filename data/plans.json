@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:48:09.372Z",
+  "updatedAt": "2026-12-19T06:31:48.755Z",
   "providers": [
     {
       "id": "cursor",
@@ -447,7 +447,7 @@
           "title": "Current dynamic rate limits and credit allowance"
         }
       ],
-      "checkedAt": "2026-12-18T06:48:09.372Z",
+      "checkedAt": "2026-12-19T06:31:48.755Z",
       "status": "ok",
       "sourceHash": "1c07f0c61eae45ab0c04bd74da31796190126ffbc4db8db77ab084390a739683",
       "plans": [
@@ -711,7 +711,7 @@
           "title": "Desktop Free daily/weekly quota and legacy migration"
         }
       ],
-      "checkedAt": "2026-12-18T06:48:09.372Z",
+      "checkedAt": "2026-12-19T06:31:48.755Z",
       "status": "ok",
       "sourceHash": "7e8eedd7b5b072d6f54c8b009bd9dc51626f3d05dfc39ceee781af012e43b9e6",
       "plans": [
@@ -816,7 +816,7 @@
           "title": "GLM Coding Plan credit allowances and reset rules"
         }
       ],
-      "checkedAt": "2026-12-18T06:48:09.372Z",
+      "checkedAt": "2026-12-19T06:31:48.755Z",
       "status": "ok",
       "sourceHash": "4c6c2b97c3eb518e6b12f34e8bc09e6a69d49f04b0640d7bb0ff6fe58bfac49c",
       "plans": [
@@ -1103,7 +1103,7 @@
           "title": "Kimi Code new and legacy membership limits"
         }
       ],
-      "checkedAt": "2026-12-18T06:48:09.372Z",
+      "checkedAt": "2026-12-19T06:31:48.755Z",
       "status": "ok",
       "sourceHash": "e621f240eb8270f35810457efa7c7a305ce257dc387a0510895a350fb434f794",
       "plans": [
@@ -1223,9 +1223,9 @@
           "title": "FAQ: requests pause only when credits are exhausted"
         }
       ],
-      "checkedAt": "2026-12-18T06:48:09.372Z",
+      "checkedAt": "2026-12-19T06:31:48.755Z",
       "status": "ok",
-      "sourceHash": "9297e76995424f00857e35c69a141a8c1b31709e9d0b045c2f2e16be4e94262e",
+      "sourceHash": "ce02cb93457b399c5289e313ad339bbc532816373670965041a138b26f4d8ad7",
       "plans": [
         {
           "id": "free",
@@ -1485,8 +1485,8 @@
         "zh": "中国大陆个人编程与 Agent 订阅。",
         "en": "Mainland China individual coding and agent subscription."
       },
-      "checkedAt": "2026-12-17T07:25:28.580Z",
-      "status": "unavailable",
+      "checkedAt": "2026-12-19T06:31:48.755Z",
+      "status": "ok",
       "sourceHash": "6de79b344e28c5d58c85fb80441bfbd7818bc4d3e66e77e173e23ef889151876",
       "plans": [
         {
@@ -1613,8 +1613,7 @@
             }
           ]
         }
-      ],
-      "error": "FetchError: Official source unavailable: docs.volcengine.com (fetch failed)"
+      ]
     },
     {
       "id": "glm-cn",
@@ -1633,7 +1632,7 @@
         "zh": "中国大陆个人编程与 Agent 订阅。",
         "en": "Mainland China individual coding and agent subscription."
       },
-      "checkedAt": "2026-12-18T06:48:09.372Z",
+      "checkedAt": "2026-12-19T06:31:48.755Z",
       "status": "ok",
       "sourceHash": "45de6d87582f3d3d61d83bc6f5d100b5a19833cb5ffa8ffe27e80cad934b7e4c",
       "plans": [
@@ -1731,9 +1730,9 @@
         "zh": "中国大陆个人编程与 Agent 订阅。",
         "en": "Mainland China individual coding and agent subscription."
       },
-      "checkedAt": "2026-12-18T06:48:09.372Z",
+      "checkedAt": "2026-12-19T06:31:48.755Z",
       "status": "ok",
-      "sourceHash": "db8fb122eaaf58659200c23170aea82e84456746fd81a1d1590c2856794b7c80",
+      "sourceHash": "0ab5bc7c8b00b2ee83ce7f40f8d44749f9f2f0602860381e1eca4793a2ec4dff",
       "plans": [
         {
           "id": "plus",
@@ -1854,7 +1853,7 @@
         "zh": "中国大陆个人编程与 Agent 订阅。",
         "en": "Mainland China individual coding and agent subscription."
       },
-      "checkedAt": "2026-12-18T06:48:09.372Z",
+      "checkedAt": "2026-12-19T06:31:48.755Z",
       "status": "ok",
       "sourceHash": "86ca82eee4e4801c80178e3c93c7ac70a7282650ae800dac6b3ddee61cfc3cc7",
       "plans": [
@@ -1981,7 +1980,7 @@
         "zh": "中国大陆个人编程与 Agent 订阅。",
         "en": "Mainland China individual coding and agent subscription."
       },
-      "checkedAt": "2026-12-18T06:48:09.372Z",
+      "checkedAt": "2026-12-19T06:31:48.755Z",
       "status": "ok",
       "sourceHash": "972d8843483e55f34201326131ad2dceb009e5c5e0bee8614deae8a1c799d613",
       "plans": [
@@ -2108,7 +2107,7 @@
         "zh": "中国大陆个人编程与 Agent 订阅。",
         "en": "Mainland China individual coding and agent subscription."
       },
-      "checkedAt": "2026-12-18T06:48:09.372Z",
+      "checkedAt": "2026-12-19T06:31:48.755Z",
       "status": "ok",
       "sourceHash": "8aa91071be470226fb28b6482082d9162d78f8f7f78f71dacfb864eb371c96cc",
       "plans": [
@@ -2218,12 +2217,12 @@
   "exchangeRate": {
     "base": "USD",
     "quote": "CNY",
-    "rate": 6.70507,
-    "rateDate": "2026-12-17",
-    "checkedAt": "2026-12-18T06:48:09.372Z",
+    "rate": 6.703756,
+    "rateDate": "2026-12-18",
+    "checkedAt": "2026-12-19T06:31:48.755Z",
     "referenceRates": {
-      "USD": 1.0711,
-      "CNY": 7.1818
+      "USD": 1.0704,
+      "CNY": 7.1757
     },
     "status": "ok",
     "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"

@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-23T07:24:56.019Z",
+  "attemptedAt": "2026-12-24T07:31:48.888Z",
   "providers": [
     {
       "id": "aliyun-cn",
@@ -32,7 +32,7 @@
     {
       "id": "copilot",
       "status": "ok",
-      "checkedAt": "2026-12-23T07:24:56.019Z",
+      "checkedAt": "2026-12-24T07:31:48.888Z",
       "changed": false
     },
     {
@@ -45,43 +45,45 @@
     {
       "id": "devin",
       "status": "ok",
-      "checkedAt": "2026-12-23T07:24:56.019Z",
+      "checkedAt": "2026-12-24T07:31:48.888Z",
       "changed": false
     },
     {
       "id": "glm",
       "status": "ok",
-      "checkedAt": "2026-12-23T07:24:56.019Z",
+      "checkedAt": "2026-12-24T07:31:48.888Z",
       "changed": false
     },
     {
       "id": "glm-cn",
       "status": "ok",
-      "checkedAt": "2026-12-23T07:24:56.019Z",
+      "checkedAt": "2026-12-24T07:31:48.888Z",
       "changed": false
     },
     {
       "id": "kimi",
-      "status": "ok",
+      "status": "needs-review",
       "checkedAt": "2026-12-23T07:24:56.019Z",
+      "error": "ReviewError: Kimi: new-member quota semantics changed",
       "changed": false
     },
     {
       "id": "kimi-cn",
-      "status": "ok",
+      "status": "needs-review",
       "checkedAt": "2026-12-23T07:24:56.019Z",
+      "error": "ReviewError: Kimi China plan or quota rules changed",
       "changed": false
     },
     {
       "id": "kiro",
       "status": "ok",
-      "checkedAt": "2026-12-23T07:24:56.019Z",
+      "checkedAt": "2026-12-24T07:31:48.888Z",
       "changed": false
     },
     {
       "id": "mimo-cn",
       "status": "ok",
-      "checkedAt": "2026-12-23T07:24:56.019Z",
+      "checkedAt": "2026-12-24T07:31:48.888Z",
       "changed": false
     },
     {
@@ -101,31 +103,31 @@
     {
       "id": "tencent-cn",
       "status": "ok",
-      "checkedAt": "2026-12-23T07:24:56.019Z",
+      "checkedAt": "2026-12-24T07:31:48.888Z",
       "changed": false
     },
     {
       "id": "tencent-hy",
       "status": "ok",
-      "checkedAt": "2026-12-23T07:24:56.019Z",
+      "checkedAt": "2026-12-24T07:31:48.888Z",
       "changed": false
     },
     {
       "id": "volc-cn",
       "status": "ok",
-      "checkedAt": "2026-12-23T07:24:56.019Z",
+      "checkedAt": "2026-12-24T07:31:48.888Z",
       "changed": false
     }
   ],
   "exchangeRate": {
     "base": "USD",
     "quote": "CNY",
-    "rate": 6.706455,
-    "rateDate": "2026-12-22",
-    "checkedAt": "2026-12-23T07:24:56.019Z",
+    "rate": 6.703034,
+    "rateDate": "2026-12-23",
+    "checkedAt": "2026-12-24T07:31:48.888Z",
     "referenceRates": {
-      "USD": 1.069,
-      "CNY": 7.1692
+      "USD": 1.0678,
+      "CNY": 7.1575
     },
     "status": "ok",
     "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"

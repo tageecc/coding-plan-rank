@@ -49,4 +49,4 @@ Web Reader — — 1.2
 Zread — — 1.2
 During off-peak hours, model usage is charged at 50% of the standard credit rate.
 Peak hours: Monday to Friday, 14:00–18:00 Singapore Standard Time (UTC+8).
-Limited-Time Offer: From November 24 to December 24, all usage of GLM-5.3-Flash will be charged at 50% of the original quota consumption rate, effectively doubling your available quota.
+Limited-Time Offer: From November 24, 2026 to January 31, 2027, all usage of GLM-5.3-Flash will be charged at 50% of the original quota consumption rate, effectively doubling your available quota.

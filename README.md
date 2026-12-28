@@ -1,4 +1,4 @@
-<a id="plans"></a>更新时间：2026-12-27 15:25（北京时间）
+<a id="plans"></a>更新时间：2026-12-28 16:22（北京时间）
 
 <table width="100%">
 <thead><tr><th width="1000" nowrap>工具</th><th width="1000" nowrap>套餐</th><th width="1000" nowrap align="right">月费/元</th><th width="1000" nowrap>重置周期</th><th width="1000" nowrap align="right">用量</th></tr></thead>
@@ -83,7 +83,7 @@
 <tr><td nowrap align="center" title="滚动五小时与共享月总额度；固定数量未公开。新订阅无周限制。">月</td><td nowrap align="right" title="滚动五小时与共享月总额度；固定数量未公开。新订阅无周限制。">未公布</td></tr>
 <tr><td rowspan="2" nowrap valign="middle" title="滚动五小时与共享月总额度；固定数量未公开。新订阅无周限制。">Ultra</td><td rowspan="2" nowrap valign="middle" align="right">1399</td><td nowrap align="center" title="滚动五小时与共享月总额度；固定数量未公开。新订阅无周限制。">5小时</td><td nowrap align="right" title="有5小时限额; 滚动五小时与共享月总额度；固定数量未公开。新订阅无周限制。">❌未公布</td></tr>
 <tr><td nowrap align="center" title="滚动五小时与共享月总额度；固定数量未公开。新订阅无周限制。">月</td><td nowrap align="right" title="滚动五小时与共享月总额度；固定数量未公开。新订阅无周限制。">未公布</td></tr>
-<tr><td rowspan="8" nowrap valign="middle" title="Kimi Code (Kimi 国际)；本次核验失败，保留上次数据">Kimi 国际 ⚠</td><td rowspan="2" nowrap valign="middle" title="国际区新计划；滚动五小时限制，另有共享月额度，数值未公开；新订阅无周上限。旧计划规则不同，年付折算价及额外付费不计入。">Plus</td><td rowspan="2" nowrap valign="middle" align="right">126.9</td><td nowrap align="center" title="国际区新计划；滚动五小时限制，另有共享月额度，数值未公开；新订阅无周上限。旧计划规则不同，年付折算价及额外付费不计入。">5小时</td><td nowrap align="right" title="有5小时限额; 国际区新计划；滚动五小时限制，另有共享月额度，数值未公开；新订阅无周上限。旧计划规则不同，年付折算价及额外付费不计入。">❌未公布</td></tr>
+<tr><td rowspan="8" nowrap valign="middle" title="Kimi Code (Kimi 国际)">Kimi 国际</td><td rowspan="2" nowrap valign="middle" title="国际区新计划；滚动五小时限制，另有共享月额度，数值未公开；新订阅无周上限。旧计划规则不同，年付折算价及额外付费不计入。">Plus</td><td rowspan="2" nowrap valign="middle" align="right">126.9</td><td nowrap align="center" title="国际区新计划；滚动五小时限制，另有共享月额度，数值未公开；新订阅无周上限。旧计划规则不同，年付折算价及额外付费不计入。">5小时</td><td nowrap align="right" title="有5小时限额; 国际区新计划；滚动五小时限制，另有共享月额度，数值未公开；新订阅无周上限。旧计划规则不同，年付折算价及额外付费不计入。">❌未公布</td></tr>
 <tr><td nowrap align="center" title="国际区新计划；滚动五小时限制，另有共享月额度，数值未公开；新订阅无周上限。旧计划规则不同，年付折算价及额外付费不计入。">月</td><td nowrap align="right" title="国际区新计划；滚动五小时限制，另有共享月额度，数值未公开；新订阅无周上限。旧计划规则不同，年付折算价及额外付费不计入。">未公布</td></tr>
 <tr><td rowspan="2" nowrap valign="middle" title="国际区新计划；滚动五小时限制，另有共享月额度，数值未公开；新订阅无周上限。旧计划规则不同，年付折算价及额外付费不计入。">Pro</td><td rowspan="2" nowrap valign="middle" align="right">260.48</td><td nowrap align="center" title="国际区新计划；滚动五小时限制，另有共享月额度，数值未公开；新订阅无周上限。旧计划规则不同，年付折算价及额外付费不计入。">5小时</td><td nowrap align="right" title="有5小时限额; 国际区新计划；滚动五小时限制，另有共享月额度，数值未公开；新订阅无周上限。旧计划规则不同，年付折算价及额外付费不计入。">❌未公布</td></tr>
 <tr><td nowrap align="center" title="国际区新计划；滚动五小时限制，另有共享月额度，数值未公开；新订阅无周上限。旧计划规则不同，年付折算价及额外付费不计入。">月</td><td nowrap align="right" title="国际区新计划；滚动五小时限制，另有共享月额度，数值未公开；新订阅无周上限。旧计划规则不同，年付折算价及额外付费不计入。">未公布</td></tr>

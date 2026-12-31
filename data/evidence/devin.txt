@@ -19,6 +19,6 @@ If you have an eligible ChatGPT plan, you can also use your ChatGPT plan to pay 
 Desktop quota rules, used for Free only; current Pro/Max use self-serve billing rules above:
 When you hit your limit
 Free: Wait until your next daily or weekly reset.
-Pro, Teams, or Max: Purchase extra usage to keep working without interruption.
+Pro or Max: Purchase extra usage to keep working without interruption.
 Your quota resets on a daily and weekly basis, based on the calendar date.
 Your daily quota is more than 1/7 of your weekly quota, enabling users who work on weekends to fully use their weekly allowance.

@@ -1,4 +1,4 @@
-<a id="plans"></a>更新时间：2027-01-01 16:34（北京时间）
+<a id="plans"></a>更新时间：2027-01-02 15:54（北京时间）
 
 <table width="100%">
 <thead><tr><th width="1000" nowrap>工具</th><th width="1000" nowrap>套餐</th><th width="1000" nowrap align="right">月费/元</th><th width="1000" nowrap>重置周期</th><th width="1000" nowrap align="right">用量</th></tr></thead>
@@ -63,7 +63,7 @@
 <tr><td nowrap align="center" title="官方列出的用量窗口为日、周，非五小时；数值与时区未公开。桌面、CLI、云端共享；超额另付费。">周</td><td nowrap align="right" title="官方列出的用量窗口为日、周，非五小时；数值与时区未公开。桌面、CLI、云端共享；超额另付费。">未公布</td></tr>
 <tr><td rowspan="2" nowrap valign="middle" title="按日历周重置，无每日上限；数值与时区未公开。桌面、CLI、云端共享；超额另付费。">Max</td><td rowspan="2" nowrap valign="middle" align="right">1333.3</td><td nowrap align="center" title="按日历周重置，无每日上限；数值与时区未公开。桌面、CLI、云端共享；超额另付费。">5小时</td><td nowrap align="right" title="无5小时限额; 按日历周重置，无每日上限；数值与时区未公开。桌面、CLI、云端共享；超额另付费。">✅不限</td></tr>
 <tr><td nowrap align="center" title="按日历周重置，无每日上限；数值与时区未公开。桌面、CLI、云端共享；超额另付费。">周</td><td nowrap align="right" title="按日历周重置，无每日上限；数值与时区未公开。桌面、CLI、云端共享；超额另付费。">未公布</td></tr>
-<tr><td rowspan="6" nowrap valign="middle" title="GLM CN (智谱 中国)">智谱 中国</td><td rowspan="2" nowrap valign="middle" title="每七天重置；另受每五小时 2,000 积分上限约束；按模型和缓存抵扣。">Lite</td><td rowspan="2" nowrap valign="middle" align="right">118</td><td nowrap align="center" title="每七天重置；另受每五小时 2,000 积分上限约束；按模型和缓存抵扣。">5小时</td><td nowrap align="right" title="有5小时限额; 每七天重置；另受每五小时 2,000 积分上限约束；按模型和缓存抵扣。">❌2000积分</td></tr>
+<tr><td rowspan="6" nowrap valign="middle" title="GLM CN (智谱 中国)；本次核验失败，保留上次数据">智谱 中国 ⚠</td><td rowspan="2" nowrap valign="middle" title="每七天重置；另受每五小时 2,000 积分上限约束；按模型和缓存抵扣。">Lite</td><td rowspan="2" nowrap valign="middle" align="right">118</td><td nowrap align="center" title="每七天重置；另受每五小时 2,000 积分上限约束；按模型和缓存抵扣。">5小时</td><td nowrap align="right" title="有5小时限额; 每七天重置；另受每五小时 2,000 积分上限约束；按模型和缓存抵扣。">❌2000积分</td></tr>
 <tr><td nowrap align="center" title="每七天重置；另受每五小时 2,000 积分上限约束；按模型和缓存抵扣。">周</td><td nowrap align="right" title="每七天重置；另受每五小时 2,000 积分上限约束；按模型和缓存抵扣。">1万积分</td></tr>
 <tr><td rowspan="2" nowrap valign="middle" title="每七天重置；另受每五小时 12,000 积分上限约束；按模型和缓存抵扣。">Pro</td><td rowspan="2" nowrap valign="middle" align="right">538</td><td nowrap align="center" title="每七天重置；另受每五小时 12,000 积分上限约束；按模型和缓存抵扣。">5小时</td><td nowrap align="right" title="有5小时限额; 每七天重置；另受每五小时 12,000 积分上限约束；按模型和缓存抵扣。">❌1.2万积分</td></tr>
 <tr><td nowrap align="center" title="每七天重置；另受每五小时 12,000 积分上限约束；按模型和缓存抵扣。">周</td><td nowrap align="right" title="每七天重置；另受每五小时 12,000 积分上限约束；按模型和缓存抵扣。">6万积分</td></tr>
